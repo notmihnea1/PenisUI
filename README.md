@@ -6,7 +6,7 @@ PenisUI is a **personal project** made by notmihnea1, with the whole goal of rev
 PenisUI is **entirely made using AI**, as i lack the personal experince to do this myself.
 
 # What's different from LineageOS 21?
-##There's almost nothing different, just the LineageOS branding being replaced with PenisUI, with the built-in Google apps package.
+## There's almost nothing different, just the LineageOS branding being replaced with PenisUI, with the built-in Google apps package.
 
 # Feel free to port this to whatever device of yours, this will stay open source.
 
