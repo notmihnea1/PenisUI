@@ -1,9 +1,9 @@
 # PenisUI
 PenisUI is based off an **unofficial** version of **LineageOS 21 (Android 14)**.
-PenisUI is paired with **built-in MindTheGapps**, so there's **no need to flash an additional Google apps pacakge**.
+PenisUI is paired with **built-in MindTheGapps**, so there's **no need to flash an additional Google apps package**.
 PenisUI brings modern day security patches to the **Redmi Note 7** (codenamed: **"lavender"**), while **remaining purely AOSP**.
 PenisUI is a **personal project** made by notmihnea1, with the whole goal of reviving my Redmi with monthly security patches.
-PenisUI is **entirely made using AI**, as i lack the personal experince to do this myself.
+PenisUI is **entirely made using AI**, as i lack the personal experience to do this myself.
 
 # What's different from LineageOS 21?
 ## There's almost nothing different, just the LineageOS branding being replaced with PenisUI, with the built-in Google apps package.
