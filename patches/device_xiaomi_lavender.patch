@@ -1,0 +1,25 @@
+diff --git a/BoardConfig.mk b/BoardConfig.mk
+index 705f838..85a241b 100644
+--- a/BoardConfig.mk
++++ b/BoardConfig.mk
+@@ -36,7 +36,7 @@ TARGET_TAP_TO_WAKE_NODE := "/sys/touchpanel/double_tap"
+ TARGET_SCREEN_DENSITY := 420
+ 
+ # Kernel
+-TARGET_KERNEL_CONFIG := lavender_defconfig
++TARGET_KERNEL_CONFIG := vendor/xiaomi/sdm660_defconfig vendor/xiaomi/lavender.config
+ 
+ # Manifest
+ DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml
+diff --git a/lineage_lavender.mk b/lineage_lavender.mk
+index 88c3dfc..720045c 100644
+--- a/lineage_lavender.mk
++++ b/lineage_lavender.mk
+@@ -45,3 +45,7 @@ PRODUCT_BRAND := Xiaomi
+ PRODUCT_MODEL := Redmi Note 7
+ 
+ TARGET_VENDOR_PRODUCT_NAME := lavender
++PRODUCT_BUILD_PROP_OVERRIDES += BUILD_DISPLAY_ID="PenisUI 1.1 stable"
++
++# MindTheGapps (Android 14 / arm64)
++$(call inherit-product, vendor/gapps/arm64/arm64-vendor.mk)
