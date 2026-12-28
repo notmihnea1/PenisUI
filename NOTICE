@@ -1,0 +1,10 @@
+PenisUI
+Copyright 2026 notmihnea1
+
+Original build scripts, patches, and UI modifications in this repository are licensed under the Apache License, Version 2.0.
+
+Upstream Components & Attributions:
+- Android Open Source Project (AOSP) & LineageOS 21: Licensed under the Apache License, Version 2.0 (https://github.com/LineageOS)
+- Linux Kernel for sdm660 / lavender: Licensed under GPL-2.0
+- MindTheGapps: Distributed under upstream MindTheGapps terms (https://mindthegapps.com/)
+- Xiaomi Redmi Note 7 (lavender) proprietary vendor blobs: Property of Xiaomi / Qualcomm
