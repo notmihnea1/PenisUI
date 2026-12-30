@@ -12,14 +12,17 @@ index 705f838..85a241b 100644
  # Manifest
  DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml
 diff --git a/lineage_lavender.mk b/lineage_lavender.mk
-index 88c3dfc..720045c 100644
+index 88c3dfc..bf783c1 100644
 --- a/lineage_lavender.mk
 +++ b/lineage_lavender.mk
-@@ -45,3 +45,7 @@ PRODUCT_BRAND := Xiaomi
+@@ -45,3 +45,10 @@ PRODUCT_BRAND := Xiaomi
  PRODUCT_MODEL := Redmi Note 7
  
  TARGET_VENDOR_PRODUCT_NAME := lavender
-+PRODUCT_BUILD_PROP_OVERRIDES += BUILD_DISPLAY_ID="PenisUI 1.1 stable"
++PRODUCT_BUILD_PROP_OVERRIDES += BUILD_DISPLAY_ID="PenisUI 1.1.4"
 +
 +# MindTheGapps (Android 14 / arm64)
 +$(call inherit-product, vendor/gapps/arm64/arm64-vendor.mk)
++
++PRODUCT_SYSTEM_PROPERTIES += \
++    lineage.updater.uri=https://raw.githubusercontent.com/notmihnea1/PenisUI/main/ota/{device}_{type}.json
