@@ -15,7 +15,8 @@ PenisUI is **entirely made using AI**, as i lack the personal experience to do t
 * **PenisUI 1.1** - Dec 17th 2026 (finally a working ROM, basically nothing different from LineageOS here). Android 14, Dec 1st 2026 patch;
 * **PenisUI 1.1.1** - Dec 18th 2026 (replaced LineageOS branding with PenisUI). Android 14, Dec 1st 2026 patch;
 * **PenisUI 1.1.2** - Dec 19th 2026 (fixed a bug where the screen would not turn on when charging). Android 14, Dec 1st 2026 patch;
-* **PenisUI 1.1.3 (latest)** - Dec 21st 2026 (upgraded system security). Android 14, Dec 5th 2026 patch;
+* **PenisUI 1.1.3** - Dec 21st 2026 (upgraded system security). Android 14, Dec 5th 2026 patch;
+* **PenisUI 1.1.4 (latest)** - Dec 30th 2026 (added a custom settings app and a built-in OTA updater). Android 14, Dec 5th 2026 patch.
 
 # Future planned versions:
 * **PenisUI 1.2 - Jan 2027** (bringing the Jan 1st 2027 patch)
